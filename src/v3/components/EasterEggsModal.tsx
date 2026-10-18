@@ -34,6 +34,11 @@ export const EasterEggsModal: React.FC<EasterEggsModalProps> = ({
   const [rocketLaunching, setRocketLaunching] = useState(false);
   const [telemetryCount, setTelemetryCount] = useState(42);
 
+  // Sync tab if triggered with a new tab
+  useEffect(() => {
+    setActiveTab(initialTab);
+  }, [initialTab]);
+
   // Trigger drum rhythm on gear 5
   const handleTriggerGear5 = () => {
     playDrumsOfLiberation();

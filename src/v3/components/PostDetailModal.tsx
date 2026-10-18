@@ -27,7 +27,18 @@ export const PostDetailModal: React.FC<PostDetailModalProps> = ({ post, onClose 
   return (
     <div className="w95-modal-overlay" onClick={onClose}>
       <div 
-        className="instagram-window-wrapper w95-dialog-window w95-box-raised" 
+        className="w95-dialog-window w95-box-raised" 
+        style={{
+          width: 360,
+          maxWidth: '92vw',
+          height: 'auto',
+          maxHeight: '88vh',
+          display: 'flex',
+          flexDirection: 'column',
+          backgroundColor: '#d4d0c8',
+          boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
+          overflow: 'hidden'
+        }}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Dialog Title Bar */}

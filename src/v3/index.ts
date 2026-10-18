@@ -11,6 +11,7 @@ export * from './components/RetroGithubView';
 export * from './components/SearchView';
 export * from './components/HomeFeedView';
 export * from './components/ResumePdfViewer';
+export * from './components/ExperienceView';
 export * from './components/ActivityView';
 export * from './PortfolioApp';
 export { PortfolioApp as default } from './PortfolioApp';

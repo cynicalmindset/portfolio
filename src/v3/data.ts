@@ -15,9 +15,9 @@ import img12 from '../assets/grid_images/download (29).jfif';
 import type { PostItem } from './types';
 
 export const v3Profile = {
-  handle: 'cynicalmindset',
-  displayName: 'Yash Gupta',
-  company: 'Petrick Animation Co.', // Authentic reference subtitle
+  handle: 'Yash Raj Gupta',
+  displayName: '@allabouttyash',
+  company: '@allabouttyash', // Authentic handle tag
   headline: 'Systems, Applications & Design',
   avatar: profileImg,
   postsCount: 60,

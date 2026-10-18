@@ -1,6 +1,15 @@
 import React, { useState, useMemo } from 'react';
 import { profile, projects } from '../../data';
 import { playClickSound } from '../sound';
+import { 
+  LogoGithub, 
+  LogoLinkedIn, 
+  LogoPdf, 
+  LogoX, 
+  LogoLeetCode, 
+  LogoCodeforces, 
+  LogoGmail 
+} from '../RetroIcons';
 
 interface SearchViewProps {
   onSelectProject?: (project: unknown) => void;
@@ -94,6 +103,27 @@ const SKILLS_LIST = [
   'TypeScript', 'Python', 'C++', 'Kotlin', 'SQL', 'React', 'Three.js / R3F',
   'Rapier 3D', 'Node.js', 'Next.js', 'ESP32', 'Bluetooth LE', 'Distributed Protocols', 'Linux'
 ];
+
+const renderProfileLogo = (id: string, fallbackTag: string) => {
+  switch (id) {
+    case 'github':
+      return <LogoGithub size={18} />;
+    case 'linkedin':
+      return <LogoLinkedIn size={18} />;
+    case 'resume':
+      return <LogoPdf size={18} />;
+    case 'twitter':
+      return <LogoX size={18} />;
+    case 'leetcode':
+      return <LogoLeetCode size={18} />;
+    case 'codeforces':
+      return <LogoCodeforces size={18} />;
+    case 'email':
+      return <LogoGmail size={18} />;
+    default:
+      return <span>{fallbackTag}</span>;
+  }
+};
 
 export const SearchView: React.FC<SearchViewProps> = () => {
   const [query, setQuery] = useState('');
@@ -222,15 +252,12 @@ export const SearchView: React.FC<SearchViewProps> = () => {
                       display: 'flex', 
                       alignItems: 'center', 
                       justifyContent: 'center', 
-                      fontSize: 10,
-                      fontWeight: 'bold',
-                      fontFamily: 'monospace',
                       background: '#fff',
-                      color: '#000080',
                       flexShrink: 0
                     }}
+                    title={link.name}
                   >
-                    {link.tag}
+                    {renderProfileLogo(link.id, link.tag)}
                   </div>
 
                   <div style={{ minWidth: 0 }}>

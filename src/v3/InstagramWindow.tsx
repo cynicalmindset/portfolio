@@ -10,8 +10,8 @@ import { RetroProjectsView } from './components/RetroProjectsView';
 import { RetroMap } from './components/RetroMap';
 import { RetroGithubView } from './components/RetroGithubView';
 import { SearchView } from './components/SearchView';
-import { HomeFeedView } from './components/HomeFeedView';
 import { ResumePdfViewer } from './components/ResumePdfViewer';
+import { ExperienceView } from './components/ExperienceView';
 import { ActivityView } from './components/ActivityView';
 import { v3Posts } from './data';
 import { loadGridImages } from './gridImages';
@@ -124,9 +124,9 @@ export const InstagramWindow: React.FC<InstagramWindowProps> = ({
             </>
           )}
 
-          {/* Bottom Nav 1: Home Feed View (Stories & Timeline) */}
-          {activeBottomNav === 'home' && (
-            <HomeFeedView />
+          {/* Bottom Nav 1: GitHub Live Stream (The first icon is now GitHub!) */}
+          {(activeBottomNav === 'home' || (activeBottomNav as string) === 'github') && (
+            <ActivityView />
           )}
 
           {/* Bottom Nav 2: Search View (All Profiles: GitHub, LinkedIn, Resume, Twitter, LeetCode, Codeforces, Email) */}
@@ -139,9 +139,9 @@ export const InstagramWindow: React.FC<InstagramWindowProps> = ({
             <ResumePdfViewer />
           )}
 
-          {/* Bottom Nav 4: Activity View (Notifications & Likes) */}
-          {activeBottomNav === 'activity' && (
-            <ActivityView />
+          {/* Bottom Nav 4: Experience View (Work, Open Source & Education) */}
+          {(activeBottomNav === 'activity' || (activeBottomNav as string) === 'experience') && (
+            <ExperienceView onNavigateToResume={() => setActiveBottomNav('resume')} />
           )}
 
           {/* Bottom 5-Button Navigation Bar (All Workable!) */}
@@ -166,8 +166,18 @@ export const InstagramWindow: React.FC<InstagramWindowProps> = ({
       {showAbout && (
         <div className="w95-modal-overlay" onClick={() => setShowAbout(false)}>
           <div 
-            className="instagram-window-wrapper w95-box-raised" 
-            style={{ width: 340 }}
+            className="w95-dialog-window w95-box-raised" 
+            style={{ 
+              width: 340, 
+              maxWidth: '92vw', 
+              height: 'auto', 
+              maxHeight: '88vh', 
+              display: 'flex', 
+              flexDirection: 'column', 
+              backgroundColor: '#d4d0c8',
+              overflow: 'hidden',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.6)'
+            }}
             onClick={(e) => e.stopPropagation()}
           >
             <div className="w95-titlebar">
@@ -188,7 +198,7 @@ export const InstagramWindow: React.FC<InstagramWindowProps> = ({
               <div style={{ fontWeight: 'bold', fontSize: 13, marginBottom: 4 }}>Instagram for Windows 95</div>
               <div style={{ fontSize: 11, color: '#444', marginBottom: 12 }}>
                 Version 3.0 (Build 1998.10.18)<br />
-                Copyright © 1995-1998 Yash Gupta (@cynicalmindset)
+                Copyright © 1995-1998 Yash Raj Gupta (@allabouttyash)
               </div>
               <p style={{ fontSize: 10, lineHeight: 1.4, margin: '8px 0', textAlign: 'left', background: '#eee', padding: 8 }}>
                 Hardware Requirements:<br />

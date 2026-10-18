@@ -1,10 +1,10 @@
 import React from 'react';
 import type { BottomNavTab } from '../types';
 import { 
-  RetroHomeIcon, 
+  RetroGithubIcon, 
   RetroSearchIcon, 
   RetroResumeIcon, 
-  RetroHeartIcon 
+  RetroBriefcaseIcon 
 } from '../RetroIcons';
 import { playClickSound } from '../sound';
 
@@ -13,6 +13,7 @@ interface BottomNavProps {
   onSelectNav: (nav: BottomNavTab) => void;
   onResumeClick?: () => void;
   onHeartClick?: () => void;
+  onExperienceClick?: () => void;
   onSearchClick?: () => void;
   onHomeClick?: () => void;
 }
@@ -22,6 +23,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
   onSelectNav,
   onResumeClick,
   onHeartClick,
+  onExperienceClick,
   onSearchClick,
   onHomeClick,
 }) => {
@@ -31,7 +33,10 @@ export const BottomNav: React.FC<BottomNavProps> = ({
     if (nav === 'home' && onHomeClick) onHomeClick();
     if (nav === 'search' && onSearchClick) onSearchClick();
     if (nav === 'resume' && onResumeClick) onResumeClick();
-    if (nav === 'activity' && onHeartClick) onHeartClick();
+    if ((nav === 'activity' || nav === 'experience')) {
+      if (onExperienceClick) onExperienceClick();
+      else if (onHeartClick) onHeartClick();
+    }
 
     onSelectNav(nav);
   };
@@ -41,10 +46,10 @@ export const BottomNav: React.FC<BottomNavProps> = ({
       <button 
         className={`retro-bnav-btn ${activeNav === 'home' ? 'active' : ''}`}
         onClick={() => handleClick('home')}
-        aria-label="Home"
-        title="Home"
+        aria-label="GitHub Feed"
+        title="GitHub / Open Source Activity Feed"
       >
-        <RetroHomeIcon />
+        <RetroGithubIcon />
       </button>
 
       <button 
@@ -66,12 +71,12 @@ export const BottomNav: React.FC<BottomNavProps> = ({
       </button>
 
       <button 
-        className={`retro-bnav-btn ${activeNav === 'activity' ? 'active' : ''}`}
+        className={`retro-bnav-btn ${activeNav === 'activity' || activeNav === 'experience' ? 'active' : ''}`}
         onClick={() => handleClick('activity')}
-        aria-label="Activity"
-        title="Activity Notifications"
+        aria-label="Experience"
+        title="Experience (Workik, Systems, KIIT)"
       >
-        <RetroHeartIcon />
+        <RetroBriefcaseIcon />
       </button>
 
       <button 

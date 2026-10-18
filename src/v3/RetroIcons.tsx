@@ -98,6 +98,14 @@ export function RetroGithubTabIcon() {
   );
 }
 
+export function RetroGithubIcon({ width = 20, height = 20 }: { width?: number; height?: number } = {}) {
+  return (
+    <svg width={width} height={height} viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ imageRendering: 'pixelated' }}>
+      <path fillRule="evenodd" clipRule="evenodd" d="M10 2C5.58 2 2 5.58 2 10C2 13.54 4.29 16.53 7.47 17.59C7.87 17.66 8.02 17.42 8.02 17.21C8.02 17.02 8.01 16.36 8.01 15.69C5.79 16.17 5.32 14.61 5.32 14.61C4.96 13.69 4.43 13.44 4.43 13.44C3.71 12.95 4.48 12.96 4.48 12.96C5.28 13.02 5.7 13.78 5.7 13.78C6.41 15 7.57 14.64 8.03 14.44C8.1 13.93 8.31 13.58 8.54 13.38C6.77 13.18 4.91 12.5 4.91 9.46C4.91 8.59 5.22 7.88 5.73 7.32C5.65 7.12 5.37 6.31 5.81 5.22C5.81 5.22 6.48 5.01 8.01 6.04C8.65 5.86 9.33 5.77 10.01 5.77C10.69 5.77 11.37 5.86 12.01 6.04C13.54 5.01 14.21 5.22 14.21 5.22C14.65 6.31 14.37 7.12 14.29 7.32C14.8 7.88 15.11 8.59 15.11 9.46C15.11 12.51 13.24 13.18 11.46 13.38C11.75 13.63 12.01 14.12 12.01 14.87C12.01 15.94 12 16.8 12 17.06C12 17.27 12.15 17.52 12.55 17.44C15.73 16.38 18.01 13.44 18.01 10C18.01 5.58 14.42 2 10 2Z" fill="#000000" />
+    </svg>
+  );
+}
+
 export function RetroHomeIcon() {
   return (
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ imageRendering: 'pixelated' }}>
@@ -145,6 +153,28 @@ export function RetroCameraIcon() {
     </svg>
   );
 }
+
+export function RetroBriefcaseIcon() {
+  return (
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ imageRendering: 'pixelated' }}>
+      {/* Handle */}
+      <path d="M7 2H13V4H15V6H13V5H7V6H5V4H7V2Z" fill="#222222" />
+      {/* Case Body */}
+      <rect x="2" y="5" width="16" height="13" fill="#8B5A2B" stroke="#000000" strokeWidth="1" />
+      {/* Lid Flap */}
+      <rect x="2" y="5" width="16" height="5" fill="#A06830" stroke="#000000" strokeWidth="1" />
+      {/* Buckles and Lock */}
+      <rect x="4" y="9" width="2" height="2" fill="#FBBF24" stroke="#78350F" strokeWidth="0.5" />
+      <rect x="14" y="9" width="2" height="2" fill="#FBBF24" stroke="#78350F" strokeWidth="0.5" />
+      <rect x="9" y="8.5" width="2" height="2.5" fill="#D1D5DB" stroke="#374151" strokeWidth="0.5" />
+      {/* Corner pads */}
+      <rect x="2" y="16" width="3" height="2" fill="#5C3A1E" />
+      <rect x="15" y="16" width="3" height="2" fill="#5C3A1E" />
+    </svg>
+  );
+}
+
+export const RetroExperienceIcon = RetroBriefcaseIcon;
 
 export function RetroHeartIcon() {
   return (
@@ -554,5 +584,79 @@ export function EasterEggStarIcon({ size = 20, style }: { size?: number; style?:
     </svg>
   );
 }
+
+// ==========================================
+// PROPER BRAND LOGOS (SEARCH VIEW & CHANNELS)
+// ==========================================
+
+export function LogoGithub({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="#181717" />
+    </svg>
+  );
+}
+
+export function LogoLinkedIn({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <rect width="24" height="24" rx="4" fill="#0A66C2" />
+      <circle cx="6.5" cy="6.5" r="2" fill="#FFFFFF" />
+      <rect x="4.8" y="10" width="3.4" height="10" fill="#FFFFFF" />
+      <path d="M11 10H14.2V11.5H14.3C14.7 10.7 15.8 9.8 17.4 9.8C20.6 9.8 21.2 11.9 21.2 14.7V20H17.8V15.2C17.8 14.1 17.8 12.6 16.2 12.6C14.6 12.6 14.4 13.8 14.4 15.1V20H11V10Z" fill="#FFFFFF" />
+    </svg>
+  );
+}
+
+export function LogoPdf({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <path d="M4 2C4 1.44772 4.44772 1 5 1H15L20 6V22C20 22.5523 19.5523 23 19 23H5C4.44772 23 4 22.5523 4 22V2Z" fill="#DC2626" />
+      <path d="M15 1V6H20L15 1Z" fill="#991B1B" />
+      <rect x="2.5" y="10" width="19" height="8.5" rx="1.5" fill="#FFFFFF" />
+      <text x="3.8" y="16.5" fill="#DC2626" fontSize="6.2" fontWeight="900" fontFamily="sans-serif" letterSpacing="0.2">PDF</text>
+    </svg>
+  );
+}
+
+export function LogoX({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <rect width="24" height="24" rx="4" fill="#000000" />
+      <path d="M17.5 4H19.8L14.7 9.8L20.7 18H16.1L12.5 13.3L8.4 18H6.1L11.5 11.9L5.8 4H10.5L13.8 8.4L17.5 4ZM16.7 16.6H17.9L9.8 5.3H8.5L16.7 16.6Z" fill="#FFFFFF" />
+    </svg>
+  );
+}
+
+export function LogoLeetCode({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" fill="#FFA116" />
+    </svg>
+  );
+}
+
+export function LogoCodeforces({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <rect x="1.5" y="9" width="5" height="13.5" rx="1.5" fill="#FFCA00" />
+      <rect x="9.5" y="1.5" width="5" height="21" rx="1.5" fill="#2178FF" />
+      <rect x="17.5" y="5.5" width="5" height="17" rx="1.5" fill="#D32F2F" />
+    </svg>
+  );
+}
+
+export function LogoGmail({ size = 20, style }: { size?: number; style?: React.CSSProperties }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={style}>
+      <path d="M3 6.5V18C3 19.1 3.9 20 5 20H8V11L3 6.5Z" fill="#4285F4" />
+      <path d="M21 6.5V18C21 19.1 20.1 20 19 20H16V11L21 6.5Z" fill="#34A853" />
+      <path d="M8 11V5C8 4.1 8.9 3.5 9.7 4L12 5.8L14.3 4C15.1 3.5 16 4.1 16 5V11L12 14L8 11Z" fill="#EA4335" />
+      <path d="M16 5L21 6.5L16 11V5Z" fill="#FBBC04" />
+      <path d="M8 5L3 6.5L8 11V5Z" fill="#C5221F" />
+    </svg>
+  );
+}
+
 
 

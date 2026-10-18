@@ -13,4 +13,4 @@ export interface PostItem {
 }
 
 export type ViewTab = 'images' | 'projects' | 'location' | 'github';
-export type BottomNavTab = 'home' | 'search' | 'resume' | 'activity' | 'profile';
+export type BottomNavTab = 'home' | 'search' | 'resume' | 'activity' | 'experience' | 'profile';
