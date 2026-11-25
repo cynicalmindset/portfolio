@@ -1,0 +1,217 @@
+﻿[
+  {
+    "owner": "OneBusAway",
+    "name": "OneBusAway",
+    "pulls": [
+      {
+        "title": "fix(analytics): guard coordinates against Null Island distance skew when location is unavailable",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/736",
+        "status": "Merged"
+      },
+      {
+        "title": "fix(obaSdk): preserve upstream HTTP error codes instead of hardcoding 500",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/734",
+        "status": "Open"
+      },
+      {
+        "title": "fix #731 (schedule): use state overrides instead of mutating derived signals",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/732",
+        "status": "Closed"
+      },
+      {
+        "title": "fix(map): validate coordinates in calculateMidpoint to prevent NaN camera crash",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/704",
+        "status": "Merged"
+      },
+      {
+        "title": "fix(trip-planner): ensure valid 24-hour midnight time formatting for input",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/701",
+        "status": "Merged"
+      },
+      {
+        "title": "fix(alerts): conditionally render More info button only when URL exists",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/694",
+        "status": "Merged"
+      },
+      {
+        "title": "fix(header): add text fallback when logo image fails to load",
+        "url": "https://github.com/OneBusAway/wayfinder/pull/693",
+        "status": "Closed"
+      }
+    ]
+  },
+  {
+    "owner": "json-schema-org",
+    "name": "JSON Schema",
+    "pulls": [
+      {
+        "title": "fix(remark): prevent options mutation across multi-file builds in remark-table-of-contents",
+        "url": "https://github.com/json-schema-org/json-schema-spec/pull/1815",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "owner": "verilator",
+    "name": "Verilator",
+    "pulls": [
+      {
+        "title": "Fix string.atoreal() ignoring embedded underscores",
+        "url": "https://github.com/verilator/verilator/pull/8730",
+        "status": "Merged"
+      },
+      {
+        "title": "Bounded queue insert() does not enforce N_MaxSize upper bound",
+        "url": "https://github.com/verilator/verilator/pull/8724",
+        "status": "Merged"
+      },
+      {
+        "title": "Bounded queue insert() does not enforce N_MaxSize upper bound (IEEE 1800-2023 7.10.2.3)",
+        "url": "https://github.com/verilator/verilator/pull/8723",
+        "status": "Closed"
+      },
+      {
+        "title": "test_regress: Unconditional import of POSIX-only pty and resource breaks driver.py on Windows",
+        "url": "https://github.com/verilator/verilator/pull/8573",
+        "status": "Merged"
+      },
+      {
+        "title": "CMake: Fix inverted WIN_FLEX_BISON check order",
+        "url": "https://github.com/verilator/verilator/pull/8571",
+        "status": "Merged"
+      }
+    ]
+  },
+  {
+    "owner": "CircuitVerse",
+    "name": "CircuitVerse",
+    "pulls": [
+      {
+        "title": "fix(vuesim): preserve connected wires when resizing TTY rows and columns",
+        "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1365",
+        "status": "Open"
+      },
+      {
+        "title": "fix(vuesim): synchronize outputBitWidth on newBitWidth in Verilog modules (#1362)",
+        "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1363",
+        "status": "Open"
+      },
+      {
+        "title": "feat(i18n): extract hardcoded strings into localization arb files",
+        "url": "https://github.com/CircuitVerse/mobile-app/pull/670",
+        "status": "Open"
+      },
+      {
+        "title": "fix(notifications): replace incorrect GROUP_NOT_FOUND with NOTIFICATION_NOT_FOUND",
+        "url": "https://github.com/CircuitVerse/mobile-app/pull/666",
+        "status": "Open"
+      },
+      {
+        "title": "ci: add Indus Appstore deployment",
+        "url": "https://github.com/CircuitVerse/mobile-app/pull/664",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "owner": "beekeeper-studio",
+    "name": "Beekeeper Studio",
+    "pulls": [
+      {
+        "title": "fix: Auto-enable SSH tunnel when SSH details are entered",
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/pull/4575",
+        "status": "Merged"
+      },
+      {
+        "title": "Fix/appimage launcher detection",
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/pull/4562",
+        "status": "Merged"
+      },
+      {
+        "title": "fix: detect direct AppImage execution for auto-updater",
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/pull/4558",
+        "status": "Closed"
+      },
+      {
+        "title": "docs: cover documentation gaps from 2026-08-01 audit",
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/pull/4557",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "owner": "godotengine",
+    "name": "Godot Engine",
+    "pulls": [
+      {
+        "title": "Added documentation for local development and contribution",
+        "url": "https://github.com/godotengine/godot-social-links/pull/7",
+        "status": "Closed"
+      },
+      {
+        "title": "Improve responsive layout and accordion behavior",
+        "url": "https://github.com/godotengine/godot-social-links/pull/4",
+        "status": "Closed"
+      }
+    ]
+  },
+  {
+    "owner": "RocketChat",
+    "name": "Rocket.Chat",
+    "pulls": [
+      {
+        "title": "chore: remove redundant await on synchronous userPreferences.getBool",
+        "url": "https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7738",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "owner": "riscv",
+    "name": "RISC-V International",
+    "pulls": [
+      {
+        "title": "fix(sync): clear stale instruction mappings during catalog sync",
+        "url": "https://github.com/riscv/riscv-isa-explorer/pull/69",
+        "status": "Closed"
+      },
+      {
+        "title": "docs: add CONTRIBUTING.md for new contributors",
+        "url": "https://github.com/riscv/riscv-isa-explorer/pull/52",
+        "status": "Closed"
+      }
+    ]
+  },
+  {
+    "owner": "donnemartin",
+    "name": "System Design Primer",
+    "pulls": [
+      {
+        "title": "Fix generator exhaustion in SpendingByCategory reducer",
+        "url": "https://github.com/donnemartin/system-design-primer/pull/1408",
+        "status": "Open"
+      },
+      {
+        "title": "Fix sys.MAXSIZE typo to sys.maxsize in BlackJackHand score calculation",
+        "url": "https://github.com/donnemartin/system-design-primer/pull/1406",
+        "status": "Open"
+      },
+      {
+        "title": "Fix Vehicle.spot_size assignment in parking_lot.py and add missing Enum import in parking_lot.ipynb",
+        "url": "https://github.com/donnemartin/system-design-primer/pull/1404",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "owner": "MLSAKIIT",
+    "name": "MLSA KIIT",
+    "pulls": [
+      {
+        "title": "add navbar and footer",
+        "url": "https://github.com/MLSAKIIT/professorpeter/pull/1",
+        "status": "Merged"
+      }
+    ]
+  }
+]
